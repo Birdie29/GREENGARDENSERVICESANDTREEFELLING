@@ -1,2 +1,22 @@
-
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
   
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Okine Sans', sans-serif;
+    font-size: 16px;
+    color-scheme: white;
+}
+
+.services{
+    background: url("/assets/clivia-orange-pplcliora.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
